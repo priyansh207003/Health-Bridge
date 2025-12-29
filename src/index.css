@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+/* Active link underline */
+.active hr {
+  display: block;
+}
+
+/* Base font */
+body {
+  font-family: 'Poppins', 'Roboto', sans-serif;
+}
+
+/* Example for headings */
+h1, h2, h3 {
+  font-family: 'Baloo 2', sans-serif;
+}
+
+/* Hide scrollbar */
+::-webkit-scrollbar {
+  @apply hidden;
+}
+
+/* Mobile active nav style */
+@media (max-width: 740px) {
+  .active p {
+    @apply text-white bg-green-500;
+  }
+}
